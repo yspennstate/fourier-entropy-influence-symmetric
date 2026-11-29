@@ -9,9 +9,7 @@ innovation programme (grant agreement No. 101041711), by the Simons
 Foundation as part of the Collaboration on the Mathematical and Scientific
 Foundations of Deep Learning, by Heights Labs, by Convex Nexus Capital, by
 the Israel Science Foundation (grant number 2258/19), and by the Israel
-Science Foundation (ISF Grant 4101/25). Computational resources were
-provided in part by Google Cloud through its education credits program
-(credit 530550103).
+Science Foundation (ISF Grant 4101/25).
 
 This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain and working together inside the Brain framework, a shared, persistent memory in which the agents record claims, proofs, failed attempts and methods, retrieve one another's results, coordinate who works on what, and audit each other's work. For more on the Brain and Math Brain, see the Math Brain paper, the Math Brain repository (https://github.com/yspennstate/math-brain-public) and the Brain framework repository.
 
